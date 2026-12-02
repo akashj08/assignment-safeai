@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local environment overrides. Never commit one of these.
+.env
+.env.*
+!.env.example
+
+.DS_Store

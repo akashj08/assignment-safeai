@@ -1,0 +1,10 @@
+*
+!app/
+!tests/
+!requirements.txt
+!requirements-dev.txt
+!pytest.ini
+
+# Deny-list anything that slipped through the allow-list above.
+**/__pycache__/
+**/*.pyc

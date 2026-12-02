@@ -1,0 +1,6 @@
+# Runtime dependencies, pinned so an image built next month is the image
+# built today. Refreshed by hand; there is no lockfile tooling here on purpose.
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+prometheus-client==0.21.1
+pydantic==2.10.4
